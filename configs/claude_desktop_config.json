@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tokopedia-mcp-server": {
+      "command": "node",
+      "args": [
+        "/path/to/tokopedia-mcp-server/bin/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
